@@ -1,0 +1,430 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <title>Miku'sportfolio</title>
+    <meta name="description" content="杉浦未来のポートフォリオです。" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="shortcut icon" href="img/favicon.ico" />
+    <link rel="stylesheet" href="https://unpkg.com/ress/dist/ress.min.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=Kaisei+Opti&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      type="text/css"
+      href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css"
+    />
+    <link
+      rel="stylesheet"
+      type="text/css"
+      href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.9.0/slick-theme.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <meta property="og:title" content="Miku's Portfolio" />
+    <meta
+      property="og:description"
+      content="Web制作・デザインのポートフォリオです。"
+    />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:url"
+      content="https://mikudesign04.github.io/portfolio/"
+    />
+    <meta
+      property="og:image"
+      content="https://mikudesign04.github.io/portfolio/img/ogp.png"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="header-logo">
+        <a href="index.html" class="logo">
+          <img src="img/coffee-logo.png" alt="logo" />
+        </a>
+      </div>
+      <div class="hamburger">
+        <span></span>
+        <span></span>
+      </div>
+      <div class="navi">
+        <ul>
+          <li><a href="#">TOP</a></li>
+          <li><a href="aboutme.html">私について</a></li>
+          <li><a href="#works">制作実績</a></li>
+          <li><a href="#service">できること</a></li>
+          <li><a href="#contact">お問い合わせ</a></li>
+        </ul>
+      </div>
+    </header>
+    <section class="mainvisual">
+      <div class="main-left">
+        <svg viewBox="0 0 320 120" class="arc-text fade-up delay-1">
+          <defs>
+            <path id="text-curve" d="M 20 100 Q 160 -20 300 100" />
+          </defs>
+          <text>
+            <textPath href="#text-curve" startOffset="50%" text-anchor="middle">
+              Welcome
+            </textPath>
+          </text>
+        </svg>
+        <p class="main-title fade-up delay-2">Miku's Portfolio</p>
+        <p class="main-sub2 fade-up delay-3">あなたの想いを、</p>
+        <p class="main-sub2 fade-up delay-4">伝わるWebサイトに。</p>
+        <p class="scroll fade-up delay-5">SCROLL</p>
+      </div>
+    </section>
+    <section class="prologue">
+      <div class="coffee-logo">
+        <img src="img/coffee-logo.png" alt="coffee-logo" />
+      </div>
+      <div class="sub-soft1"></div>
+      <div class="sub-soft2"></div>
+      <div class="main-soft">
+        <p class="soft-text">はじめまして。杉浦未来です。</p>
+        <p class="soft-text">
+          数ある中からこのポートフォリオをご覧いただき<br />本当にありがとうございます。
+        </p>
+        <p class="soft-text">
+          このサイトでは、私のこれまでのことや制作した作品を紹介しています。<br />
+          少しでも私のことを知ってもらえたら嬉しいです。
+        </p>
+        <p class="soft-text">どうぞ、一息ついてごゆっくりご覧ください。</p>
+      </div>
+    </section>
+    <section class="profile">
+      <h1 class="fade-up delay-1">自己紹介</h1>
+      <h2 class="fade-up delay-2">PROFILE</h2>
+      <div class="container">
+        <div class="profile-inner">
+          <div class="profile-text fade-up delay-3">
+            <p>
+              1998年生まれ。<br />千葉県出身、静岡県在住。<br />趣味はカフェ巡り&文房具収集
+            </p>
+            <p>
+              飲食で働いてきた経験から<br />誰かの「ちょっと心地いい」「ちょっと好き」と<br />思える場所をつくることが好きです。
+            </p>
+            <div class="btn">
+              <a href="aboutme.html" class="custom-btn btn1">詳しく見る</a>
+            </div>
+          </div>
+          <div class="profile-img fade-up delay-3">
+            <img src="img/girl-pc.png" alt="パソコンをしている女の子" />
+          </div>
+        </div>
+      </div>
+    </section>
+    <div class="back-img1"></div>
+    <section id="works">
+      <div class="container">
+        <h1 class="fade-up delay-1">制作実績</h1>
+        <h2 class="fade-up delay-2">works</h2>
+        <div class="works work-left fade-up delay-3">
+          <div class="work-img">
+            <a href="wokrs1.html">
+              <img src="img/work1.png" alt="制作実績1" />
+            </a>
+          </div>
+          <div class="work-text">
+            <p class="hashtag">#website</p>
+            <p class="work-title">ハワイアンカフェHP</p>
+            <p class="work-sub">
+              架空のハワイアンカフェを想定して<br />
+              制作しました。
+            </p>
+            <div class="btn2"><a href="wokrs1.html">詳しく見る</a></div>
+          </div>
+        </div>
+        <div class="works work-right fade-up">
+          <div class="work-text">
+            <p class="hashtag">#banner</p>
+            <p class="work-title">SNS広告バナー</p>
+            <p class="work-sub">
+              カフェの新メニュー告知を想定した<br />広告バナーを制作しました。
+            </p>
+            <div class="btn2"><a href="works2.html">詳しく見る</a></div>
+          </div>
+          <div class="work-img">
+            <a href="works2.html">
+              <img src="img/work2.png" alt="制作実績2" />
+            </a>
+          </div>
+        </div>
+        <div class="works work-left fade-up">
+          <div class="work-img">
+            <a href="works3.html">
+              <img src="img/work3.png" alt="制作実績3" />
+            </a>
+          </div>
+          <div class="work-text">
+            <p class="hashtag">#snsdesign</p>
+            <p class="work-title">フィード投稿画像デザイン</p>
+            <p class="work-sub">
+              在宅ワークのリアルな体験談を伝える<br />フィード画像デザインを制作しました。
+            </p>
+            <div class="btn2"><a href="works3.html">詳しく見る</a></div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="service">
+      <h1 class="fade-up delay-1">できること</h1>
+      <h2 class="fade-up delay-2">SERVICE MENU</h2>
+      <div class="container">
+        <p class="fade-up delay-2">
+          見る人、使う人の気持ちに寄り添った<br class="sub-br" />
+          分かりやすさはもちろん、訪れた人が心地よく感じられるような<br />思いやりのあるデザインを大切にしています。
+        </p>
+        <div class="service-menu">
+          <div class="service service1 fade-up">
+            <h3 class="service-title">Webデザイン制作</h3>
+            <img src="img/design.png" alt="webdesign" />
+            <div class="service-btn">
+              <button class="s-hamburger" aria-expanded="false">
+                <span class="plus">＋</span>
+                <span>詳しく見る</span>
+              </button>
+              <div class="more-contents">
+                <div class="more-inner">
+                  <p>
+                    Webサイト、LPなどのデザインを<br />制作いたします。世界観を壊さず、目的に沿った<br />デザインを制作します。
+                  </p>
+                  <div class="tool-box">
+                    <p class="tool">使用ツール</p>
+                    <p class="tppl-name">Canva,figma</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="service service2 fade-up">
+            <h3 class="service-title">Webサイト制作</h3>
+            <img src="img/website.png" alt="website" />
+            <div class="service-btn">
+              <button class="s-hamburger" aria-expanded="false">
+                <span class="plus">＋</span>
+                <span>詳しく見る</span>
+              </button>
+              <div class="more-contents">
+                <div class="more-inner">
+                  <p>
+                    デザインカンプを忠実に再現いたします。<br />レスポンシブ対応、<br />修正依頼も承ります。
+                  </p>
+                  <div class="tool-box">
+                    <p class="tool">使用ツール</p>
+                    <p class="tppl-name">
+                      HTML,css,<br />
+                      JavaScript,Visual Studio Code
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="service service3 fade-up">
+            <h3 class="service-title">SNS画像制作</h3>
+            <img src="img/insta.png" alt="insta" class="insta" />
+            <div class="service-btn">
+              <button class="s-hamburger" aria-expanded="false">
+                <span class="plus">＋</span>
+                <span>詳しく見る</span>
+              </button>
+              <div class="more-contents">
+                <div class="more-inner">
+                  <p>SNSフィード投稿、<br />ストーリー画像も対応可能です。</p>
+
+                  <div class="tool-box">
+                    <p class="tool">使用ツール</p>
+                    <p class="tppl-name">Canva,figma</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="service service4 fade-up">
+            <h3 class="service-title">動画編集</h3>
+            <img src="img/movie.png" alt="movie" />
+            <div class="service-btn">
+              <button class="s-hamburger" aria-expanded="false">
+                <span class="plus">＋</span>
+                <span>詳しく見る</span>
+              </button>
+              <div class="more-contents">
+                <div class="more-inner">
+                  <p>
+                    SNSリール制作いたします。<br />素材を活かすリズムよいカット、<br />目を惹くテロップ設計が
+                    可能です。
+                  </p>
+                  <div class="tool-box">
+                    <p class="tool">使用ツール</p>
+                    <p class="tppl-name">Cupcut</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <div class="back-img2"></div>
+    <section id="contact">
+      <h1 class="fade-up delay-1">お問い合わせ</h1>
+      <h2 class="fade-up delay-2">CONTACT</h2>
+
+      <div class="contact-text fade-up delay-3">
+        <p class="contact-text1">
+          最後までご覧いただきありがとうございました。
+        </p>
+        <p>
+          ご相談でも、ちょっとしたご質問でも。<br />お気軽にメッセージ頂けたら嬉しいです。
+        </p>
+      </div>
+
+      <div class="contact-form fade-up delay-3">
+        <form
+          id="contact-form"
+          target="hidden_iframe"
+          action="https://docs.google.com/forms/d/e/1FAIpQLSfBZxtPkN6JBbTykv7ymQGcgU5RxFLwCUCHhEDxUFxu2zpxlA/formResponse"
+          method="POST"
+        >
+          <div class="form-item">
+            <label for="name">お名前</label>
+            <input type="text" id="name" name="entry.1884265043" required />
+          </div>
+
+          <div class="form-item">
+            <label for="email">メールアドレス</label>
+            <input type="email" id="email" name="entry.1212348438" required />
+          </div>
+
+          <div class="form-item">
+            <p>ご依頼内容</p>
+            <div class="radio-group">
+              <label>
+                <input
+                  type="radio"
+                  name="entry.1963406753"
+                  value="Webサイト制作"
+                  required
+                />
+                Webサイト制作
+              </label>
+              <label>
+                <input
+                  type="radio"
+                  name="entry.1963406753"
+                  value="LP制作"
+                  required
+                />
+                LP制作
+              </label>
+
+              <label>
+                <input
+                  type="radio"
+                  name="entry.1963406753"
+                  value="バナー制作・SNSデザイン"
+                />
+                バナー・SNSデザイン
+              </label>
+
+              <label>
+                <input type="radio" name="entry.1963406753" value="その他" />
+                その他
+              </label>
+            </div>
+          </div>
+
+          <div class="form-item">
+            <label for="message">お問い合わせ内容</label>
+            <textarea id="message" name="entry.513669972" required></textarea>
+          </div>
+          <div class="form-submit">
+            <button type="submit">送信する</button>
+          </div>
+        </form>
+        <iframe
+          name="hidden_iframe"
+          id="hidden_iframe"
+          style="display: none"
+        ></iframe>
+        <!-- 送信完了メッセージ -->
+        <div id="contact-thanks" hidden>
+          <p class="thanks-en">THANK YOU</p>
+          <h3 class="thank-h3">お問い合わせありがとうございます。</h3>
+          <p>メッセージを受け付けました。</p>
+          <p>ご連絡いただきありがとうございました。</p>
+          <a href="#">トップページへ戻る</a>
+        </div>
+      </div>
+    </section>
+    <footer>
+      <div class="navi">
+        <ul>
+          <li><a href="#">TOP</a></li>
+          <li><a href="aboutme.html">私について</a></li>
+          <li><a href="#works">制作実績</a></li>
+          <li><a href="#service">できること</a></li>
+          <li><a href="#contact">お問い合わせ</a></li>
+        </ul>
+      </div>
+      <small>@miku-portfplio</small>
+    </footer>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.9.0/slick.min.js"></script>
+    <script src="js/main.js"></script>
+    <script>
+      const prologue = document.querySelector(".prologue");
+
+      const observer = new IntersectionObserver(
+        (entries) => {
+          if (entries[0].isIntersecting) {
+            document.querySelector(".sub-soft1").classList.add("is-show");
+
+            setTimeout(() => {
+              document.querySelector(".sub-soft2").classList.add("is-show");
+            }, 500);
+
+            setTimeout(() => {
+              document.querySelector(".main-soft").classList.add("is-show");
+            }, 1000);
+
+            observer.disconnect();
+          }
+        },
+        {
+          threshold: 0.2,
+        },
+      );
+
+      observer.observe(prologue);
+
+      // const contactForm = document.getElementById("contact-form");
+      // const contactThanks = document.getElementById("contact-thanks");
+      // const hiddenIframe = document.getElementById("hidden_iframe");
+
+      // let isSubmitted = false;
+
+      // contactForm.addEventListener("submit", () => {
+      //   isSubmitted = true;
+      // });
+
+      // hiddenIframe.addEventListener("load", () => {
+      //   if (!isSubmitted) return;
+
+      //   contactForm.style.display = "none";
+      //   contactThanks.hidden = false;
+      //   isSubmitted = false;
+      // });
+    </script>
+  </body>
+</html>

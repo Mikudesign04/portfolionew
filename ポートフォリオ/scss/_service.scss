@@ -1,0 +1,167 @@
+@charset "UTF-8";
+@use "variables" as v;
+@use "mixin" as m;
+
+.service {
+  max-width: 98%;
+  border: 1px #a6ae94 solid;
+  padding: 20px 10px;
+  margin-top: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+#service {
+  padding-bottom: 80px;
+  padding: 0 80px;
+  text-align: center;
+  margin-bottom: 120px;
+}
+.service img {
+  width: 300px;
+  max-width: 350px;
+  height: 250px;
+  object-fit: contain;
+  display: block;
+  // margin: 0 auto 30px;
+}
+/* ボタンと説明部分の親要素 */
+.service-btn {
+  background-color: #a6ae94;
+  color: #f7f3eb;
+  width: 200px;
+  max-width: 100%;
+  margin: auto auto 0;
+  transition: width 0.5s ease;
+}
+
+/* 詳しく見るボタン */
+.s-hamburger {
+  width: 100%;
+  // padding: 20px 10px;
+  border: none;
+  background: transparent;
+  color: inherit;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  // padding-left: 20px;
+  gap: 20px;
+  cursor: pointer;
+  font: inherit;
+}
+
+/* ＋マーク */
+.plus {
+  font-size: 28px;
+  transition: transform 0.3s ease;
+}
+
+/* 開閉する部分 */
+.more-contents {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 0.5s ease;
+}
+.more-contents > .more-inner {
+  min-height: 0;
+  overflow: hidden;
+}
+
+/* 説明文 */
+.more-contents > p {
+  margin: 0;
+  padding: 0 20px;
+  line-height: 1.8;
+}
+
+/* 使用ツールのボックス */
+.more-inner {
+  margin: 0 20px;
+  padding: 0 15px;
+  background-color: #a6ae94;
+  color: #f7f3e8;
+  text-align: center;
+  min-height: 0;
+  overflow: hidden;
+}
+
+/* 開いたとき */
+.more-contents {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 0.5s ease;
+}
+/* 開いたときに「詳しく見る」の文字だけ消す */
+.service-btn.is-open .s-hamburger span:last-child {
+  display: none;
+}
+.service-btn.is-open {
+  width: 100%;
+  align-self: flex-start;
+}
+.service-btn.is-open .more-contents {
+  grid-template-rows: 1fr;
+}
+/* 開いたときの説明文 */
+.service-btn.is-open .more-contents > p {
+  padding: 10px 20px;
+}
+
+/* ＋を回転させる */
+.service-btn.is-open .plus {
+  transform: rotate(45deg);
+}
+/* 奥の白いボックス */
+.tool-box {
+  position: relative;
+  margin: 35px 0 10px;
+  padding: 30px 10px 15px;
+  background-color: #f7f3eb;
+  border: 1px solid #51483f;
+  color: #51483f;
+}
+
+/* 手前の見出しプレート */
+.tool-box .tool {
+  position: absolute;
+  top: -22px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 75%;
+  margin: 0;
+  padding: 10px 5px;
+  background-color: #f7f3eb;
+  border: 1px solid #51483f;
+  font-size: 18px;
+}
+
+/* ツール名 */
+.tool-box .tool-name {
+  margin: 0;
+  padding: 10px 0 0;
+  font-size: 20px;
+  letter-spacing: 2px;
+}
+.service-menu {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 40px;
+  margin-top: 40px;
+  align-items: start;
+}
+
+@media (max-width: 800px) {
+  .service-menu {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    .service {
+      width: 100%;
+      margin: 0 auto;
+    }
+  }
+  #service {
+    padding: 0 20px;
+  }
+}

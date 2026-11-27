@@ -1,0 +1,26 @@
+@charset "UTF-8";
+@use "variables" as v;
+@use "mixin" as m;
+footer {
+  margin-top: 60px;
+  background-color: #a6ae94;
+  padding: 40px 20px;
+  .navi ul {
+    justify-content: center;
+    margin-bottom: 40px;
+  }
+  small {
+    color: #f7f3eb;
+    display: block;
+    text-align: center;
+  }
+}
+
+@media (max-width: 800px) {
+  footer {
+    margin-top: 0;
+    .navi ul {
+      display: block;
+    }
+  }
+}

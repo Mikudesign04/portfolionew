@@ -1,0 +1,334 @@
+@charset "UTF-8";
+@use "variables" as v;
+@use "mixin" as m;
+#my-mind {
+  h2 {
+    margin-bottom: 0;
+  }
+}
+#aboutme {
+  h1 {
+    margin-top: 200px;
+  }
+}
+.my-mind {
+  position: relative;
+  //   min-height: 600px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  padding: 40px 5%;
+  // max-width: 800px;
+  .main-soft {
+    padding: 40px;
+    min-height: 300px;
+    width: auto;
+    transform: translateX(40px);
+  }
+}
+@media (min-width: 801px) {
+  .my-mind > .main-soft {
+    position: relative;
+    left: -100px;
+  }
+}
+
+/* 2つ目：楕円を左、女の子を右 */
+.my-mind-reverse {
+  position: relative;
+}
+
+.my-mind-reverse .main-soft {
+  min-height: 300px;
+  padding: 40px;
+  background: rgba(107, 89, 72, 0.12);
+  border-radius: 50%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  z-index: 1;
+  clip-path: none;
+  text-align: left;
+  transform: translateX(200px);
+  width: 35%;
+  // transform: translateX(-100px);
+  //   margin-left: 20px;
+}
+
+.my-mind-reverse .coffee-logo {
+  left: auto;
+  right: 8%;
+}
+
+.my-mind-reverse .sub-soft1 {
+  left: auto;
+  right: 32%;
+}
+
+.my-mind-reverse .sub-soft2 {
+  left: auto;
+  right: 40%;
+}
+
+.my-history {
+  display: grid;
+  grid-template-columns: 100px 1fr;
+  // column-gap: 20px;
+  // row-gap: 20px;
+
+  width: 90%;
+  margin: 0 auto;
+  position: relative;
+  dt {
+    width: 35%;
+    box-sizing: border-box;
+    padding: 30px 0;
+    margin: 0;
+    text-align: left;
+
+    display: flex;
+
+    // align-items: center;
+    justify-content: flex-start;
+  }
+
+  dd {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 30px 0;
+
+    text-align: left;
+    border-left: #6b5948 1px solid;
+    padding-left: 40px;
+  }
+}
+
+.my-history dt::after {
+  content: "";
+  display: block;
+  width: 30px;
+  height: 1px;
+  background-color: #6b5948;
+  flex-shrink: 0;
+  margin-left: 40px;
+  margin-top: 10px;
+}
+.history-text {
+  background-color: #fff;
+  padding: 20px;
+  margin: 20px 0;
+  border-radius: 30px;
+}
+
+/* ▼ 走っている女の子（history-img1）の調整 */
+.history-img1 {
+  position: absolute;
+  /* 2005年の行のあたりに来るように数値は調整してください */
+  top: 350px;
+  right: 100px;
+  width: 250px; /* デザインに合わせてサイズ調整してください */
+  z-index: 2;
+
+  img {
+    width: 100%;
+    height: auto;
+  }
+}
+.history-img2 {
+  position: absolute;
+  /* 2005年の行のあたりに来るように数値は調整してください */
+  top: 1150px;
+  right: 100px;
+  width: 250px; /* デザインに合わせてサイズ調整してください */
+  z-index: 2;
+
+  img {
+    width: 100%;
+    height: auto;
+  }
+}
+@media (max-width: 800px) {
+  #aboutme {
+    h1 {
+      margin-top: 80px;
+    }
+  }
+  .history-img1 {
+    display: none;
+    // width: 100px;
+    // right: 20px;
+    // top: 380px;
+  }
+  .history-img2 {
+    display: none;
+    // width: 100px;
+    // right: 50px;
+    // top: 1500px;
+  }
+  .my-history dt {
+    width: 20%;
+  }
+
+  .my-history dd {
+    width: 80%;
+    font-size: 12px;
+    margin-left: -35px;
+  }
+  .my-history dt::after {
+    margin-left: 10px;
+  }
+
+  /* スマホ表示（画面幅が768px以下の場合） */
+
+  /* --- 1つ目の「私の思い」 --- */
+  .my-mind {
+    display: flex;
+    flex-direction: column; /* 上下縦並びに変更 */
+    align-items: center;
+    justify-content: center;
+    padding: 30px;
+    position: relative;
+
+    /* 1. 大きいもくもく（テキスト）を一番上 */
+    .main-soft {
+      order: 1;
+      width: 350px;
+      height: 350px;
+      min-height: auto;
+      transform: translateX(0); /* PC用の横ズレをリセット */
+      margin-bottom: 0;
+    }
+
+    /* 2. 小さいもくもく（装飾）を真ん中に配置 */
+    .sub-soft1 {
+      display: block; /* 非表示にせず表示させる */
+      order: 2;
+      position: static; /* absoluteを解除してテキストと画像の間に入れる */
+      width: 80px; /* サイズ（調整可） */
+      height: 80px; /* サイズ（調整可） */
+      background: rgba(107, 89, 72, 0.12); /* main-softと同じ薄いブラウン系 */
+      border-radius: 50%;
+      margin-top: 40px;
+      transform: translateX(-60px); /* 上下の余白 */
+    }
+
+    /* 使わないもう一つの小さいもくもくは非表示 */
+    .sub-soft2 {
+      display: none;
+    }
+
+    /* 3. 女の子の画像を一番下 */
+    .coffee-logo {
+      order: 3;
+      position: static; /* absoluteを解除 */
+      margin-top: 5px;
+      width: 200px;
+
+      img {
+        /* スマホ用の画像サイズ */
+        height: auto;
+      }
+    }
+  }
+
+  /* --- 2つ目の「私の思い」（reverse） --- */
+  .my-mind-reverse {
+    display: flex;
+    flex-direction: column; /* 上下縦並びに変更 */
+    align-items: center;
+    justify-content: center;
+    padding: 30px 5%;
+    position: relative;
+
+    /* 1. 大きいもくもく（テキスト）を一番上 */
+    .main-soft {
+      order: 1;
+      width: 350px;
+      height: 350px;
+      min-height: auto;
+      transform: translateX(0); /* PC用の横ズレをリセット */
+      margin-bottom: 0;
+    }
+    /* 2. 小さいもくもく（装飾）を真ん中に配置 */
+    .sub-soft1 {
+      display: block; /* 非表示にせず表示させる */
+      order: 2;
+      position: static; /* absoluteを解除してテキストと画像の間に入れる */
+      width: 80px; /* サイズ（調整可） */
+      height: 80px; /* サイズ（調整可） */
+      background: rgba(107, 89, 72, 0.12); /* main-softと同じ薄いブラウン系 */
+      border-radius: 50%;
+      margin-top: 40px;
+      transform: translateX(-60px); /* 上下の余白 */
+    }
+
+    .sub-soft2 {
+      display: none;
+    }
+
+    /* 3. 女の子の画像を一番下 */
+    .coffee-logo {
+      order: 3;
+      position: static;
+      margin-top: 5px;
+
+      transform: none;
+      width: 100%;
+
+      img {
+        width: 250px;
+        height: auto;
+      }
+    }
+  }
+}
+
+.my-mind {
+  /* 最初は透明にする */
+  .sub-soft1,
+  .sub-soft2,
+  .main-soft {
+    opacity: 0;
+    transform: translateY(30px);
+    transition:
+      opacity 1s ease,
+      transform 1s ease;
+  }
+
+  /* ふわっと浮かび上がる */
+  .sub-soft1.is-show,
+  .sub-soft2.is-show,
+  .main-soft.is-show {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+/* MY HISTORY：右からスライド */
+.slide-in-right {
+  opacity: 0;
+  transform: translateX(100px);
+  transition:
+    opacity 0.8s ease,
+    transform 0.8s ease;
+}
+
+.slide-in-right.is-show {
+  opacity: 1;
+  transform: translateX(0);
+}
+/* 下からふわっと表示 */
+.my-history dt,
+.my-history dd {
+  opacity: 0;
+  transform: translateY(25px);
+  transition:
+    opacity 0.7s ease,
+    transform 0.7s ease;
+}
+
+/* 表示されたとき */
+.my-history dt.is-show,
+.my-history dd.is-show {
+  opacity: 1;
+  transform: translateY(0);
+}
